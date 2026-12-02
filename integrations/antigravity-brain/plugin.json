@@ -1,0 +1,8 @@
+{
+  "name": "model-desk-brain",
+  "displayName": "Model Desk 主脑",
+  "version": "0.1.0",
+  "description": "把当前聊天接到本机模型工作台的共享主脑：派发执行任务、按需读取简报和同源会话统计、独立验收。项目、会话与主脑身份由启动配置绑定，模型参数不能覆盖。",
+  "author": "Model Desk",
+  "license": "MIT"
+}

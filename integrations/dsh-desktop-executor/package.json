@@ -1,0 +1,23 @@
+{
+  "name": "model-desk-dsh-desktop-executor",
+  "version": "0.1.2",
+  "private": true,
+  "description": "Local Model Desk dispatch to DSH desktop sessions",
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "executor-plugin.cjs",
+  "engines": {
+    "dsh": "0.2.2-rc.5"
+  },
+  "files": [
+    "*.cjs",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "cordis.patch.yml"
+    }
+  }
+}

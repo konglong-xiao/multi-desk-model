@@ -1,0 +1,34 @@
+{
+  "mcpServers": {
+    "model-desk-brain": {
+      "command": "node",
+      "args": [
+        "launch.mjs"
+      ],
+      "env": {
+        "MODEL_DESK_WORKBENCH_ROOT": "${MODEL_DESK_WORKBENCH_ROOT}",
+        "MODEL_DESK_PROJECT": "${MODEL_DESK_PROJECT}",
+        "MODEL_DESK_ANTIGRAVITY_CONVERSATION": "${MODEL_DESK_ANTIGRAVITY_CONVERSATION}",
+        "MODEL_DESK_PANEL_URL": "http://127.0.0.1:8765"
+      },
+      "cwd": "${PLUGIN_ROOT}",
+      "variables": [
+        {
+          "name": "MODEL_DESK_WORKBENCH_ROOT",
+          "title": "工作台安装目录",
+          "description": "填写包含 model-desk-core 的工作台绝对路径。"
+        },
+        {
+          "name": "MODEL_DESK_PROJECT",
+          "title": "当前项目目录",
+          "description": "填写本次协作项目的绝对路径。"
+        },
+        {
+          "name": "MODEL_DESK_ANTIGRAVITY_CONVERSATION",
+          "title": "责任会话标识",
+          "description": "同一次协作重连时沿用这个标识。新协作使用另一个标识。"
+        }
+      ]
+    }
+  }
+}
